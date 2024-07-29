@@ -18,3 +18,12 @@ AWS App Runner は、ウェブアプリケーションを自動的に構築し�
 アプリケーションの各コンポーネントを柔軟にスケールして、アプリケーションの回復力に対するリスクを軽減し、俊敏性とイノベーションを促進します。
 https://aws.amazon.com/jp/apprunner/
 
+### AWS App Runnerのデメリット
+・オートスケーリングの条件が同時実行数のみ（CPU使用率などでスケーリングはできません）
+・サイドカーコンテナに対応していない
+・セキュリティグループによるIP制限付加（WAFを使用すれば可能です）
+https://qiita.com/mczki/items/b2bcad903c923a09c04d
+
+### [AWS App RunnerとECS Fargateの違い・メリットとデメリット
+https://go-to-k.hatenablog.com/entry/2022/02/13/035248
+
