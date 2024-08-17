@@ -25,5 +25,6 @@ https://aws.amazon.com/jp/apprunner/
 https://qiita.com/mczki/items/b2bcad903c923a09c04d
 
 ### AWS App RunnerとECS Fargateの違い・メリットとデメリット
+https://business.ntt-east.co.jp/content/cloudsolution/column-489.html
 https://go-to-k.hatenablog.com/entry/2022/02/13/035248
 
