@@ -72,3 +72,6 @@ NoSQLでは全文検索やインデックスが難しく、Elasticsearchのよ�
 SNSでは、多対多のユーザー関係、時間軸に基づいたフィルタリング、行動分析、相互フォロワー解析など、多様な場面で複雑なクエリが必要です。
 特にリレーショナルなデータや条件に基づいたクエリでは、NoSQLデータベース（例えばDynamoDB）では工夫が必要になりますが、
 クエリの最適化や検索専用のエンジンとの連携によって解決可能です。
+
+Amazon OpenSearch Service(旧Amazon Elasticsearch Service)についての公式ページ
+https://aws.amazon.com/jp/opensearch-service/
