@@ -14,6 +14,15 @@ DynamoDB の特徴を生かしたゲームのバックエンドのサーバー�
 https://aws.amazon.com/jp/builders-flash/202209/dynamodb-serverless-friend-microservice/
 
 
+### マイクロサービスとゲーム(SNSも)
+今回の記事ではそんなマイクロサービスとゲームの相性、そしてハードルが高く見られがちなマイクロサービスの始め方を話したいと思います。
+モノリスの壁をできるだけ避け、スケールする、デザインにあったテクノロジーを選べる、止まらないゲームを開発するにはデータベースを分ける事を最初に意識する事で自然とマイクロサービスを構築できるようになってきます。
+マイクロサービスをまたいだトランザクションを持つ事に難しさを感じる方は多いでしょう。[AWS for Games Advent Calendar 2022](https://qiita.com/advent-calendar/2022/aws-for-games)　の9日目の記事に”マイクロサービスとトランザクション”という記事があります。
+マッチング機能はマッチング開始のリクエストとマッチング完了のレスポンスは必然的に非同期になる特徴を持っているので、自然と非同期な他サービスから処理が分離された物を作る事になります。
+AWS のデベロッパー向けウェブマガジンURL付き。
+https://qiita.com/itkh/items/a25c6a1d94b851b154f6
+
+
 ### DynamoDBで多対多の関係を管理するためのベストプラクティス
 隣接関係のリストは、Amazon DynamoDB の多対多の関係のモデリングに役立つ設計パターンです。より一般的には、DynamoDB のグラフデータ (ノードとエッジ) を表現する方法です。
 https://docs.aws.amazon.com/ja_jp/amazondynamodb/latest/developerguide/bp-adjacency-graphs.html
