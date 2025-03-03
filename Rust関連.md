@@ -5,7 +5,7 @@
 https://qiita.com/Yuki_Oshima/items/860a859fb85365a609fc
 
 
-# フレームワークasync-graphqlとDynamoDBの相性
+# Rustフレームワークasync-graphqlとDynamoDBの相性
 1. async-graphql（最適）
 ✅ 適している理由:
 
