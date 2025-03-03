@@ -1,3 +1,7 @@
+# async-graphqlのGitHubリポジトリ
+https://github.com/async-graphql
+
+
 # 【RustでのAWS Lambda開発完全ガイド】
 
 この記事はRustでAWS Lambda開発を行うにあたっての全体プロセスのガイドです。RustでLambda関数を実装し、そのコードを実行するためのDockerコンテナイメージを作成します。次にそのイメージを自動でビルドしLambda関数を更新するCI/CDをCodePipelineで構築します。他に複数のLambda関数を一つのクレートで管理し、それらを一括でデプロイする方法についても解説します。
