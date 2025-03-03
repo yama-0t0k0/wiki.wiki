@@ -3,3 +3,35 @@
 この記事はRustでAWS Lambda開発を行うにあたっての全体プロセスのガイドです。RustでLambda関数を実装し、そのコードを実行するためのDockerコンテナイメージを作成します。次にそのイメージを自動でビルドしLambda関数を更新するCI/CDをCodePipelineで構築します。他に複数のLambda関数を一つのクレートで管理し、それらを一括でデプロイする方法についても解説します。
 
 https://qiita.com/Yuki_Oshima/items/860a859fb85365a609fc
+
+
+# 各フレームワークとDynamoDBの相性
+1. async-graphql（最適）
+✅ 適している理由:
+
+非同期処理 (async/await) に完全対応 → rusoto_dynamodb（非同期のDynamoDBクライアント）や aws-sdk-dynamodb とスムーズに統合可能。
+Rustの tokio ベースの非同期エコシステムと相性が良い。
+DynamoDBへのクエリを非同期で処理できるため、パフォーマンスが向上。
+🚀 おすすめの用途:
+
+DynamoDBから非同期でデータを取得するGraphQL API
+高速レスポンスが求められるアプリケーション
+
+use async_graphql::{Object, Context};
+use aws_sdk_dynamodb::Client;
+
+struct QueryRoot;
+
+#[Object]
+impl QueryRoot {
+    async fn get_item(&self, ctx: &Context<'_>, id: String) -> Option<MyItem> {
+        let client = ctx.data_unchecked::<Client>();
+        let result = client.get_item()
+            .table_name("MyTable")
+            .key("id", id.into())
+            .send()
+            .await;
+        
+        result.ok().map(|res| MyItem::from(res))
+    }
+}
