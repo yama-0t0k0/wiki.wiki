@@ -1,5 +1,6 @@
 # async-graphqlのGitHubリポジトリ
 https://github.com/async-graphql
+https://github.com/async-graphql/async-graphql
 
 
 # 【RustでのAWS Lambda開発完全ガイド】
