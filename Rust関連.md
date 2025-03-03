@@ -17,6 +17,7 @@ DynamoDBへのクエリを非同期で処理できるため、パフォーマン
 DynamoDBから非同期でデータを取得するGraphQL API
 高速レスポンスが求められるアプリケーション
 
+'''
 use async_graphql::{Object, Context};
 use aws_sdk_dynamodb::Client;
 
@@ -35,3 +36,4 @@ impl QueryRoot {
         result.ok().map(|res| MyItem::from(res))
     }
 }
+'''
