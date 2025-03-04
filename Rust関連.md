@@ -57,3 +57,8 @@ impl QueryRoot {
     }
 }
 ``` 
+
+
+# REST vs gRPC vs GraphQLの自分なりのまとめと結論
+結論：要件に依るものが大きいが、API実装するときに、ジュニアエンジニアが多い環境だったり、チョッパヤで実装したいならREST、自社サービスで運用も見据えてならGraphQLかgRPC(Webブラウザ〜サーバー間の場合はgRPC-Web)
+https://zenn.dev/shibata/articles/9374d29fced86b
