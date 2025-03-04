@@ -1,12 +1,19 @@
-# 非同期GraphQLブック
+# GraphQL関連
+
+## GraphQLを導入する時に考えておいたほうが良いこと
+メルカリShopsのBFFでGraphQLを採用しリリースしてから約半年たった今、
+これまでを振り返ってGraphQLサーバーを実装する上での課題やあらかじめ考えておくと良い項目をまとめてみました。
+https://engineering.mercari.com/blog/entry/20220303-concerns-with-using-graphql/
+
+## Rust × GraphQL
+
+### 非同期GraphQLブック
 https://async-graphql.github.io/async-graphql/en/index.html
 
-
-# Rustで実装されたGraphQLサーバーライブラリ
+### Rustで実装されたGraphQLサーバーライブラリ
 https://docs.rs/async-graphql/latest/async_graphql/
 
-
-# async-graphqlのGitHubリポジトリ
+### async-graphqlのGitHubリポジトリ
 https://github.com/async-graphql
 https://github.com/async-graphql/async-graphql
 
