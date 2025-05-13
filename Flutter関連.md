@@ -1,3 +1,7 @@
+# Flutterフロントエンド＋Dart GraphQL＋Firestore構成
+
+
+
 # Flutterでアプリをリリースビルドする際のAndroidとiOSそれぞれの流れ
 Flutterで始めるモバイルアプリ開発 第30回
 Flutterで各アプリをマーケットに公開する際のビルドまでの流れについて、
