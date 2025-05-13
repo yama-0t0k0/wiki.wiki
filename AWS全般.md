@@ -51,6 +51,14 @@ https://go-to-k.hatenablog.com/entry/2022/02/13/035248
   * [App Runner で REST API を実装してみるメモ](https://zenn.dev/goubou/scraps/6c2b61b56ce72f)
   
 
+## Lambda を使用したマイクロサービス_構成図の例
+このアーキテクチャでは、各アプリケーションコンポーネントが疎結合化され、別々にデプロイおよび運用されます。マイクロサービスを構築するために必要なものは、Amazon API Gateway を使用して作成した API と、続いて AWS Lambda によって起動される関数のみです。 
+https://docs.aws.amazon.com/ja_jp/whitepapers/latest/serverless-multi-tier-architectures-api-gateway-lambda/microservices-with-lambda.html
+
+利点と課題についての公式ドキュメント
+https://aws.amazon.com/jp/blogs/news/comparing-design-approaches-for-building-serverless-microservices/
+
+
 ## AWS で 500 USD 分のクレジットを使用して、次の生成 AI アプリケーションを構築する 
 お客様は、プロフィール資格に基づき、生成 AI サービスのテストに使用できる 500 USD 分の Amazon Web Services (AWS) クレジットを申請することができます。AWS は、お客様が生成 AI の力を使用してビジネスを変革できるように、献身的に支援いたします。 |   | AWS で 500 USD 分のクレジットを使用して、次の生成 AI アプリケーションを構築する |   | お客様は、プロフィール資格に基づき、生成 AI サービスのテストに使用できる 500 USD 分の Amazon Web Services (AWS) クレジットを申請することができます。AWS は、お客様が生成 AI の力を使用してビジネスを変革できるように、献身的に支援いたします。 |  
 -- | -- | -- | -- | -- | --
