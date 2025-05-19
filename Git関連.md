@@ -1,4 +1,4 @@
-# subブランチの変更を強制的にmainブランチにマージ
+# subブランチの変更をmainブランチにマージ
 ```bash
 git branch | cat
 ```
