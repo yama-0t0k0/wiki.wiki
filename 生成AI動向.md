@@ -1,3 +1,7 @@
+## 2025/6 第2週
+
+* [Notion、まだ"手打ち"で消耗してる？今すぐ「Notion AI」だ。](https://x.com/kohaku_nft/status/1931458773450719444?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
+
 ## 2025/6 第１週
 * https://x.com/sutoroveli/status/1929691925093011616?s=46&t=x1sD5xKMNpgUj5BGPl5BLg
 * https://x.com/wad0427/status/1929444914615533871?s=46&t=x1sD5xKMNpgUj5BGPl5BLg
