@@ -1,1 +1,1 @@
-* https://x.com/googleworkspace/status/1924495262552133733?s=46&t=x1sD5xKMNpgUj5BGPl5BLg
+* [Google Workspace のカレンダーでは、最新の空き時間情報を共有できます。](https://x.com/googleworkspace/status/1924495262552133733?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
