@@ -1,4 +1,5 @@
 ## 2025/6 第2週
+* https://x.com/pop_ikeda/status/1931309938858754424?s=46&t=x1sD5xKMNpgUj5BGPl5BLg
 * https://www.youtube.com/watch?v=tHoJAwrs1q8
 * [Notion、まだ"手打ち"で消耗してる？今すぐ「Notion AI」だ。](https://x.com/kohaku_nft/status/1931458773450719444?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
 
