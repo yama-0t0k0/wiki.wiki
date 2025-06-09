@@ -1,5 +1,6 @@
 ## 2025/6 第2
 
+* [AnthropicのCEOが衝撃発言「AIが今後1-5年でエントリーレベルのホワイトカラー職50%を奪い、失業率10-20%まで上昇する可能性」](https://x.com/pop_ikeda/status/1931848718849847623?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
 * [Claude Code使い倒してみるとぜんぜん違った。タスク分解してテスト実行して実装する流れがプロの職人技すぎる。](https://x.com/9m/status/1931697328530084267?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
 * [現状のヒューマノイドロボットですらここまで器用に工場作業ができている。当たり前だが、ここから更に指数関数的に性能は上がっていき、それに反比例してコストは下がっていく](https://x.com/sutoroveli/status/1931641818375975159?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
 * [Gemini 2.5 Proのオープンソースの拡張機能を使うことで、ブラウザのあらゆるタスクを完全に自律実行。](https://x.com/taziku_co/status/1931678191779025310?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
