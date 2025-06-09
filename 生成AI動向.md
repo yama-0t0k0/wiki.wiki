@@ -1,5 +1,7 @@
 ## 2025/6 第2
 
+* [Google の2つのツールを使い
+UI デザイン & 実装 を効率化](https://x.com/kawai_design/status/1925814690912895431?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
 * [Google AI StudioのBuild機能を使えば誰でも簡単にAIアプリを構築できます。](https://x.com/ctgptlb/status/1931984802468794689?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
 * [AnthropicのCEOが衝撃発言「AIが今後1-5年でエントリーレベルのホワイトカラー職50%を奪い、失業率10-20%まで上昇する可能性」](https://x.com/pop_ikeda/status/1931848718849847623?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
 * [Claude Code使い倒してみるとぜんぜん違った。タスク分解してテスト実行して実装する流れがプロの職人技すぎる。](https://x.com/9m/status/1931697328530084267?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
