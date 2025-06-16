@@ -7,6 +7,9 @@
 * [AI と連携し、シームレスな協働を実現 - Traehttps://www.trae.ai › ...](https://www.trae.ai/ja#:~:text=Trae%20%E3%81%AF%E3%80%81%E7%9B%B4%E6%84%9F%E7%9A%84%E3%81%AA,%E7%9A%84%E3%81%AB%E9%96%8B%E7%99%BA%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%80%82&text=Trae%20%E3%81%AF%E9%AB%98%E5%BA%A6%E3%81%AA%E8%87%AA%E5%8B%95,%E5%86%86%E6%BB%91%E3%81%AB%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%BE%E3%81%99%E3%80%82)
 
 ### Genspark
+* 無料AI検索エンジン『Genspark』とは？ 使い方の徹底解説！
+Rozetta Square
+[https://rozetta-square.jp › ナレッジ](https://rozetta-square.jp/knowledge/8705/)
 
 ### Echo AI 音声文字起こし・ボイスメモ
 * [Echo AI 音声文字起こし・ボイスメモとボイスレコーダー 4+](https://apps.apple.com/jp/app/echo-ai-%E9%9F%B3%E5%A3%B0%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97-%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%A1%E3%83%A2%E3%81%A8%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC/id6738732089)
