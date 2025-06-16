@@ -1,10 +1,14 @@
 ## 2025/6/3週目
 
 ### Supabase
+* [Supabase | The Postgres Development Platform.
+https://supabase.com](https://qiita.com/UKI_datascience/items/19d690753890b63a29c6)](https://supabase.com/)
 * [Supabaseとは？初心者向けに分かりやすく解説！Qiita
 https://qiita.com › Database](https://qiita.com/UKI_datascience/items/19d690753890b63a29c6)
 
 ### Bolt.new
+* [Bolt.new
+https://bolt.new](https://bolt.new/)
 * [今さらながら Bolt.new について徹底的に調べてみた　2025年05月13日更新](https://qiita.com/syukan3/items/c8000073ffed31a9c0e8)
 
 ### Trae
@@ -12,6 +16,8 @@ https://qiita.com › Database](https://qiita.com/UKI_datascience/items/19d69075
 Trae IDE はAIと連携し、ワークフローをスムーズに連携することでシームレスな協働を実現、最高のパフォーマンス効率を実現します。
 
 ### Genspark
+* [Genspark Super Agent: The Ultimate All-in-One AI Companion
+https://www.genspark.ai](https://www.genspark.ai/)
 * [無料AI検索エンジン『Genspark』とは？ 使い方の徹底解説！
 Rozetta Square
 https://rozetta-square.jp](https://rozetta-square.jp/knowledge/8705/)
