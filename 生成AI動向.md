@@ -1,4 +1,4 @@
-## 2025/6 第2
+## 2025/6/2週目
 
 * [Google の2つのツールを使い
 UI デザイン & 実装 を効率化](https://x.com/kawai_design/status/1925814690912895431?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
@@ -11,7 +11,7 @@ UI デザイン & 実装 を効率化](https://x.com/kawai_design/status/1925814
 * [最新AIエージェント！AnthropicのClaude Codeが凄かったので解説してみた](https://www.youtube.com/watch?v=tHoJAwrs1q8)
 * [Notion、まだ"手打ち"で消耗してる？今すぐ「Notion AI」だ。](https://x.com/kohaku_nft/status/1931458773450719444?s=46&t=x1sD5xKMNpgUj5BGPl5BLg)
 
-## 2025/6 第１週
+## 2025/6/1週目
 * https://x.com/sutoroveli/status/1929691925093011616?s=46&t=x1sD5xKMNpgUj5BGPl5BLg
 * https://x.com/wad0427/status/1929444914615533871?s=46&t=x1sD5xKMNpgUj5BGPl5BLg
 * https://x.com/ctgptlb/status/1929911574225137761?s=46&t=x1sD5xKMNpgUj5BGPl5BLg
