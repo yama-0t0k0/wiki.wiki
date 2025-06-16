@@ -5,15 +5,17 @@
 https://supabase.com](https://qiita.com/UKI_datascience/items/19d690753890b63a29c6)](https://supabase.com/)
 * [Supabaseとは？初心者向けに分かりやすく解説！Qiita
 https://qiita.com › Database](https://qiita.com/UKI_datascience/items/19d690753890b63a29c6)
+オープンソースの「Supabase」は、Firebaseの代替として注目されており、SQLベース（PostgreSQL）でデータ管理がしやすく認証・リアルタイム・ストレージなどの機能が充実。
 
 ### Bolt.new
 * [Bolt.new
 https://bolt.new](https://bolt.new/)
 * [今さらながら Bolt.new について徹底的に調べてみた　2025年05月13日更新](https://qiita.com/syukan3/items/c8000073ffed31a9c0e8)
+Bolt.new とは、StackBlitz社が開発したAIを活用したアプリ開発ツールで、プログラミング知識がなくても直感的な操作でWebアプリやデジタルプロダクトを作成・デプロイできます。AIがデザインや機能の提案を自動で行い、迅速なプロトタイピングと開発をサポートします。
 
 ### Trae
 * [AI と連携し、シームレスな協働を実現 - Traehttps://www.trae.ai › ...](https://www.trae.ai/ja#:~:text=Trae%20%E3%81%AF%E3%80%81%E7%9B%B4%E6%84%9F%E7%9A%84%E3%81%AA,%E7%9A%84%E3%81%AB%E9%96%8B%E7%99%BA%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%80%82&text=Trae%20%E3%81%AF%E9%AB%98%E5%BA%A6%E3%81%AA%E8%87%AA%E5%8B%95,%E5%86%86%E6%BB%91%E3%81%AB%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%BE%E3%81%99%E3%80%82)
-Trae IDE はAIと連携し、ワークフローをスムーズに連携することでシームレスな協働を実現、最高のパフォーマンス効率を実現します。
+Trae IDEは、AIを活用した適応型IDEで、開発者の生産性を向上させます。コードリポジトリから、ネット検索や共有ドキュメントまで、あらゆる開発コンテキストを深く理解でき、コード補完、マルチモーダル入力（画像認識）、自動タスク実行など、高度な機能を提供します。カスタムルールを設定することで、AI の動作をあなたのワークフローと連携させ、思い通りの実行を実現できます。
 
 ### Genspark
 * [Genspark Super Agent: The Ultimate All-in-One AI Companion
@@ -21,6 +23,7 @@ https://www.genspark.ai](https://www.genspark.ai/)
 * [無料AI検索エンジン『Genspark』とは？ 使い方の徹底解説！
 Rozetta Square
 https://rozetta-square.jp](https://rozetta-square.jp/knowledge/8705/)
+Gensparkは複数の信頼できる情報源からデータを収集し、ファクトチェックを実施することで、ユーザーに正確な情報を届ける無料AI検索エンジンです。
 
 ### Echo AI 音声文字起こし・ボイスメモ
 * [Echo AI 音声文字起こし・ボイスメモとボイスレコーダー 4+](https://apps.apple.com/jp/app/echo-ai-%E9%9F%B3%E5%A3%B0%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97-%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%A1%E3%83%A2%E3%81%A8%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC/id6738732089)
