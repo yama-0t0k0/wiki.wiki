@@ -1,6 +1,14 @@
 ## 2025/6/3週目
 
+### Bolt.new
 * [今さらながら Bolt.new について徹底的に調べてみた　2025年05月13日更新](https://qiita.com/syukan3/items/c8000073ffed31a9c0e8)
+
+### Trae
+
+### Genspark
+
+### Echo AI 音声文字起こし・ボイスメモ
+[Echo AI 音声文字起こし・ボイスメモとボイスレコーダー 4+](https://apps.apple.com/jp/app/echo-ai-%E9%9F%B3%E5%A3%B0%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97-%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%A1%E3%83%A2%E3%81%A8%E3%83%9C%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%80%E3%83%BC/id6738732089)
 
 
 ## 2025/6/2週目
