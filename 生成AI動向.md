@@ -11,7 +11,7 @@ https://qiita.com › Database](https://qiita.com/UKI_datascience/items/19d69075
 * [Bolt.new
 https://bolt.new](https://bolt.new/)
 * [今さらながら Bolt.new について徹底的に調べてみた　2025年05月13日更新](https://qiita.com/syukan3/items/c8000073ffed31a9c0e8)
-Bolt.new とは、StackBlitz社が開発したAIを活用したアプリ開発ツールで、プログラミング知識がなくても直感的な操作でWebアプリやデジタルプロダクトを作成・デプロイできます。AIがデザインや機能の提案を自動で行い、迅速なプロトタイピングと開発をサポートします。
+Bolt.new とは、StackBlitz社が開発したAI活用型アプリ開発ツールで、プログラミング知識がなくても直感的な操作でWebアプリやデジタルプロダクトを作成・デプロイできます。AIがデザインや機能の提案を自動で行い、迅速なプロトタイピングと開発をサポートします。
 
 ### Trae
 * [AI と連携し、シームレスな協働を実現 - Traehttps://www.trae.ai › ...](https://www.trae.ai/ja#:~:text=Trae%20%E3%81%AF%E3%80%81%E7%9B%B4%E6%84%9F%E7%9A%84%E3%81%AA,%E7%9A%84%E3%81%AB%E9%96%8B%E7%99%BA%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%99%E3%80%82&text=Trae%20%E3%81%AF%E9%AB%98%E5%BA%A6%E3%81%AA%E8%87%AA%E5%8B%95,%E5%86%86%E6%BB%91%E3%81%AB%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%BE%E3%81%99%E3%80%82)
