@@ -5,7 +5,7 @@
 https://supabase.com](https://qiita.com/UKI_datascience/items/19d690753890b63a29c6)](https://supabase.com/)
 * [Supabaseとは？初心者向けに分かりやすく解説！Qiita
 https://qiita.com › Database](https://qiita.com/UKI_datascience/items/19d690753890b63a29c6)
-オープンソースの「Supabase」は、Firebaseの代替として注目されており、SQLベース（PostgreSQL）でデータ管理がしやすく認証・リアルタイム・ストレージなどの機能が充実。
+オープンソースの「Supabase」は、Firebaseの代替として注目されており、SQLベース（PostgreSQL）でデータ管理がしやすく、認証・リアルタイム・ストレージなどの機能が充実。
 
 ### Bolt.new
 * [Bolt.new
