@@ -8,3 +8,4 @@ https://modelcontextprotocol.io/overview
 ## Dart MCP Server
 Dartプロジェクトの公式MCPサーバーで、タスクとドキュメント管理のAIインターフェースを提供します。
 https://dart.cn/tools/mcp-server/
+https://github.com/dart-lang/ai/tree/main/pkgs/dart_mcp_server
